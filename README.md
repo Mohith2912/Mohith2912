@@ -24,34 +24,38 @@
 
 </div>
 
-## 🌟 A little about me
+---
 
-I’m a developer who enjoys turning rough ideas into clean, practical experiences. I learn by building, explore new technologies with intention, and enjoy sharing the journey along the way.
+## 👨‍💻 About Me
+
+I'm **Mohith Dharshan**, a Computer Science & Engineering undergraduate at **Easwari Engineering College, Chennai**, focused on **DevOps engineering**, **cloud automation**, and **AI/ML training**. I enjoy building resilient infrastructure, automating repetitive engineering workflows, and breaking down complex machine learning concepts into hands-on, practical lessons.
+
+> *“Automate the repeatable. Measure what matters. Teach what you learn.”*
+
+## 🎯 Focus Areas
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-🔭 **Currently exploring**<br />
-New ideas, useful products, and better ways to build.
-
-🌱 **Always improving**<br />
-My development skills through hands-on projects.
+### ⚙️ DevOps & Cloud Automation
+- Designing reliable **CI/CD pipelines** with GitHub Actions & Jenkins
+- Containerization & orchestration using **Docker** and **Kubernetes**
+- Infrastructure as Code & configuration with **Terraform** and **Ansible**
+- Monitoring, logging & observability with **Prometheus** and **Grafana**
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-💡 **I care about**<br />
-Thoughtful design, automation, and creative problem-solving.
-
-🤝 **Open to**<br />
-Collaboration, feedback, and interesting conversations.
+### 🧠 AI/ML Trainer & Mentoring
+- Teaching core **Python, Data Science & ML** workflows from first principles
+- Hands-on sessions covering **model training, evaluation & deployment**
+- Guiding learners through **Scikit-learn, PyTorch & TensorFlow** projects
+- Translating theory into real-world, reproducible **MLOps** pipelines
 
 </td>
 </tr>
 </table>
-
-> *“Stay curious. Keep building. Make it useful.”*
 
 ## 🧰 My toolbox
 
