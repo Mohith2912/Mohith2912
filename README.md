@@ -57,21 +57,32 @@ I'm **Mohith Dharshan**, a Computer Science & Engineering undergraduate at **Eas
 </tr>
 </table>
 
-## 🧰 My toolbox
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### Languages & core technologies
+#### 🐳 DevOps, Containers & Infrastructure as Code
+<img src="https://skillicons.dev/icons?i=python,bash,docker,kubernetes,linux,terraform,ansible,jenkins" alt="Python, Bash, Docker, Kubernetes, Linux, Terraform, Ansible, and Jenkins" />
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css,react,nodejs" alt="Python, JavaScript, TypeScript, HTML, CSS, React, and Node.js" />
+#### ☁️ Cloud, CI/CD & Observability
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,githubactions,nginx,prometheus,grafana,git,github" alt="AWS, GCP, Azure, GitHub Actions, Nginx, Prometheus, Grafana, Git, and GitHub" />
 
-### Tools I enjoy using
+#### 🤖 AI/ML, Data & Backend Services
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,jupyter,anaconda,fastapi,postgres,mongodb,redis" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV, Jupyter, Anaconda, FastAPI, PostgreSQL, MongoDB, and Redis" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,mongodb,postgres,docker,linux" alt="Git, GitHub, VS Code, Figma, MongoDB, PostgreSQL, Docker, and Linux" />
+#### 🧰 Platforms & Workflow Tools
+<img src="https://skillicons.dev/icons?i=vscode,figma,postman,cloudflare,vercel" alt="VS Code, Figma, Postman, Cloudflare, and Vercel" />
 
 </div>
 
-<p align="center"><i>A quick snapshot of the technologies I enjoy working with—this toolbox is always evolving.</i></p>
+| Domain | Core Capabilities |
+| :--- | :--- |
+| **Automation & CI/CD** | GitHub Actions, Jenkins, Shell/Python scripting, reproducible builds & release pipelines |
+| **Cloud & Containers** | Linux administration, Docker, Kubernetes, Nginx, cloud deployments (AWS / GCP / Azure) |
+| **AI/ML & Training** | Supervised/unsupervised learning, PyTorch, TensorFlow, Scikit-learn, curriculum & lab design |
+| **Data & Observability** | PostgreSQL, MongoDB, Redis, FastAPI model serving, Prometheus & Grafana monitoring |
 
 ## 🚀 Featured projects
 
