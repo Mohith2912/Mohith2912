@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 6 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-contribution-heatmap.yml"
+      - "scripts/generate_contribution_heatmap.py"
 
 permissions:
   contents: write
@@ -19,17 +25,27 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Download latest contribution heatmap
+      - name: Download latest contribution data
         run: |
-          mkdir -p assets
-          curl --fail --location --retry 3 \
-            "https://github-contributions.vercel.app/api/v1/Mohith2912?y=last" \
-            --output assets/contribution-heatmap.json
+          DATA_FILE="$RUNNER_TEMP/contribution-heatmap.json"
+          if curl --fail --location --retry 3 --max-time 20 \
+            "https://github-contributions-api.jogruber.de/v4/Mohith2912?y=last" \
+            --output "$DATA_FILE"; then
+            echo "DATA_FILE=$DATA_FILE" >> "$GITHUB_ENV"
+          else
+            echo "Primary API failed; falling back to GitHub contributions page."
+            DATA_FILE="$RUNNER_TEMP/contribution-heatmap.html"
+            curl --fail --location --retry 3 --max-time 20 \
+              "https://github.com/users/Mohith2912/contributions" \
+              --output "$DATA_FILE"
+            echo "DATA_FILE=$DATA_FILE" >> "$GITHUB_ENV"
+          fi
 
       - name: Generate warm dark heatmap
-        run: python scripts/generate_contribution_heatmap.py \
-          assets/contribution-heatmap.json \
-          assets/contribution-heatmap.svg
+        run: |
+          python3 scripts/generate_contribution_heatmap.py \
+            "$DATA_FILE" \
+            assets/contribution-heatmap.svg
 
       - name: Commit heatmap update
         run: |
