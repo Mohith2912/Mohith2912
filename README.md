@@ -84,54 +84,70 @@ I'm **Mohith Dharshan**, a Computer Science & Engineering undergraduate at **Eas
 | **AI/ML & Training** | Supervised/unsupervised learning, PyTorch, TensorFlow, Scikit-learn, curriculum & lab design |
 | **Data & Observability** | PostgreSQL, MongoDB, Redis, FastAPI model serving, Prometheus & Grafana monitoring |
 
-## 🚀 Featured projects
+---
 
-<div align="center">
+## 🚀 Featured Projects
 
-<a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/🔎%20Browse%20all%20repositories-Visit%20my%20project%20shelf-36BCF7?style=for-the-badge" alt="Browse all repositories" /></a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-</div>
+#### [AI-Layer](https://github.com/Mohith2912/AI-Layer)
+Opt-in professional people-discovery platform with natural-language query parsing, extracted filter review, and explainable matches with visible provenance.
+<br />`TypeScript` · `AI Search` · `Explainability`
 
-As the project shelf grows, this is the perfect place to spotlight the work I’m most excited about—built with curiosity, care, and a healthy amount of iteration.
+</td>
+<td width="50%" valign="top">
 
-## 📊 GitHub at a glance
+#### [College-Ext (Beyond Syllabus)](https://github.com/Mohith2912/College-Ext)
+Interactive learning platform featuring unit-wise notes, visual modules, quizzes, flashcards, podcasts, and AI-assisted study tools.
+<br />`TypeScript` · `EdTech` · `AI Tools`
 
-<div align="center">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p>
-  <img src="https://img.shields.io/badge/📈%20GitHub%20Statistics-0F172A?style=for-the-badge" alt="GitHub Statistics" />
-  <img src="https://img.shields.io/badge/💻%20Most%20Used%20Languages-0369A1?style=for-the-badge" alt="Most Used Languages" />
+#### [UrbanFurniture Business OS](https://github.com/Mohith2912/UrbanFurniture)
+Business operations workspace covering inventory, GST invoicing, purchases, sales, and reporting with a Python Flask API and PostgreSQL backend.
+<br />`Python` · `Flask` · `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+#### [PeoplePay360](https://github.com/Mohith2912/PeoplePay360)
+Integrated HR and payroll ERP workflow platform connecting administrators, HR managers, and employees under unified role-based controls.
+<br />`JavaScript` · `ERP` · `Workflows`
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/Browse%20All%20Repositories-37%2B%20Projects-1E293B?style=for-the-badge&logo=github&logoColor=FACC15" alt="Browse all repositories" /></a>
 </p>
 
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohith2912&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Mohith's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohith2912&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Mohith2912&show_icons=true&bg_color=0D1117&title_color=FACC15&icon_color=F97316&text_color=E2E8F0&border_color=1E293B&rank_icon=github" alt="Mohith's GitHub statistics" />
+  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohith2912&layout=compact&bg_color=0D1117&title_color=FACC15&text_color=E2E8F0&border_color=1E293B" alt="Most used languages" />
 </div>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mohith2912&theme=tokyonight&hide_border=true&ring=36BCF7&fire=F59E0B&currStreakLabel=36BCF7" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=Mohith2912&background=0D1117&border=1E293B&stroke=1E293B&ring=F97316&fire=FACC15&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F97316&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
 </p>
+
+<h4 align="center">🔥 Live Contribution Heatmap (Auto-Updated Daily via GitHub Actions)</h4>
 
 <p align="center">
   <picture>
     <source srcset="./assets/contribution-heatmap.svg" />
-    <img src="./assets/contribution-heatmap.svg" alt="Mohith's GitHub contribution calendar in dark orange, yellow, red, and dark red" />
+    <img src="./assets/contribution-heatmap.svg" alt="Mohith's live GitHub contribution heatmap" />
   </picture>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohith2912&bg_color=0D1117&title_color=FACC15&text_color=FDBA74&color=F97316&line=DC2626&point=7F1D1D&area=true&area_color=EA580C&hide_border=true&custom_title=Mohith's%20Contribution%20Heatmap" alt="Dark red, orange, and yellow GitHub contribution activity heatmap" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20work-View%20repositories-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work" /></a>
-  <a href="https://github.com/Mohith2912?tab=followers"><img src="https://img.shields.io/badge/Join%20the%20journey-Follow%20along-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Follow along" /></a>
-</p>
-
-<details>
-<summary><b>🐍 Want an extra bit of motion?</b></summary>
-
-Add a contribution-snake workflow later if you want a live animation here. Keeping it out of the README for now means the profile stays fast and works immediately in a fresh repository.
-</details>
 
 ## 🤝 Let’s connect
 
