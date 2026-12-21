@@ -149,21 +149,24 @@ Integrated HR and payroll ERP workflow platform connecting administrators, HR ma
   </picture>
 </p>
 
-## 🤝 Let’s connect
+---
 
-I’m always happy to talk about projects, learning, technology, or a good idea worth exploring.
+## 🤝 Let’s Connect
 
 <div align="center">
 
-<a href="https://github.com/Mohith2912"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:jmohith2912@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="tel:+917845122655"><img src="https://img.shields.io/badge/Phone-7845122655-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone" /></a>
-<a href="https://www.linkedin.com/in/mohith-dharshan-994357381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+Open to **DevOps collaborations**, **AI/ML workshops & training sessions**, and engineering conversations.
 
-📧 **jmohith2912@gmail.com** · 📞 **7845122655**
+<p>
+  <a href="https://www.linkedin.com/in/mohith-dharshan-994357381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:jmohith2912@gmail.com"><img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+917845122655"><img src="https://img.shields.io/badge/Phone-7845122655-1E293B?style=for-the-badge&logo=whatsapp&logoColor=FACC15" alt="Phone" /></a>
+  <a href="https://github.com/Mohith2912"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-### ⭐ If something here helps you, feel free to follow along!
+📧 **jmohith2912@gmail.com** &nbsp;·&nbsp; 📞 **+91 78451 22655** &nbsp;·&nbsp; 📍 **Chennai, Tamil Nadu, India**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=90&section=footer" alt="Decorative footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C2D12,50:1E1B4B,100:0B1120&height=100&section=footer" alt="Decorative footer" width="100%" />
 
 </div>
