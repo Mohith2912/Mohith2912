@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175" role="img" aria-label="Mohith2912 GitHub Statistics">
+  <defs>
+    <linearGradient id="sc-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF3D46"/><stop offset="100%" stop-color="#F2B84B"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="175" rx="12" fill="#0D1117" stroke="#262228" stroke-width="1.5"/>
+  <rect x="0" y="0" width="460" height="3" rx="1.5" fill="url(#sc-line)"/>
+  <text x="24" y="34" fill="#F2B84B" font-family="-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700">Mohith2912 · GitHub Snapshot</text>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13">
+    <text x="24" y="70" fill="#B7AEB2">Public Repositories</text><text x="436" y="70" text-anchor="end" fill="#FFFFFF" font-weight="700">36</text>
+    <text x="24" y="98" fill="#B7AEB2">Followers</text><text x="436" y="98" text-anchor="end" fill="#FFFFFF" font-weight="700">10</text>
+    <text x="24" y="126" fill="#B7AEB2">Total Stars / Forks</text><text x="436" y="126" text-anchor="end" fill="#FFFFFF" font-weight="700">1 / 0</text>
+    <text x="24" y="154" fill="#B7AEB2">Achievements</text><text x="436" y="154" text-anchor="end" fill="#FF8478" font-weight="700">Pull Shark · YOLO</text>
+  </g>
+</svg>

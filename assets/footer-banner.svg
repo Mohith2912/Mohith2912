@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="fb-bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A0F1A"/>
+      <stop offset="50%" stop-color="#1A0B11"/>
+      <stop offset="100%" stop-color="#090709"/>
+    </linearGradient>
+    <linearGradient id="fb-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF3D46" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#F2B84B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EF3D46" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="72" rx="12" fill="url(#fb-bg)"/>
+  <rect x="0" y="0" width="1200" height="2" rx="1" fill="url(#fb-line)"/>
+  <text x="600" y="42" text-anchor="middle" fill="#B7AEB2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4">DATA SPEAKS WHEN YOU ENGINEER IT  ·  MOHITH DHARSHAN J</text>
+</svg>

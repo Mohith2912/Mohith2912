@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175" role="img" aria-label="Most used languages by repository count">
+  <defs>
+    <clipPath id="bar-clip"><rect x="24" y="54" width="412" height="10" rx="5"/></clipPath>
+    <linearGradient id="lc-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EF3D46"/><stop offset="100%" stop-color="#F2B84B"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="175" rx="12" fill="#0D1117" stroke="#262228" stroke-width="1.5"/>
+  <rect x="0" y="0" width="460" height="3" rx="1.5" fill="url(#lc-line)"/>
+  <text x="24" y="34" fill="#F2B84B" font-family="-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700">Top Languages (by Repository)</text>
+  <g clip-path="url(#bar-clip)"><rect x="24.0" y="54" width="169.6" height="10" fill="#F1E05A"/><rect x="193.6" y="54" width="84.8" height="10" fill="#3178C6"/><rect x="278.5" y="54" width="72.7" height="10" fill="#3572A5"/><rect x="351.2" y="54" width="48.5" height="10" fill="#663399"/><rect x="399.6" y="54" width="24.2" height="10" fill="#E34C26"/><rect x="423.9" y="54" width="12.1" height="10" fill="#F34B7D"/></g>
+  <circle cx="29" cy="92" r="4.5" fill="#F1E05A"/><text x="42" y="96" fill="#E6E0E3" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5">JavaScript <tspan fill="#9A9096">41%</tspan></text><circle cx="243" cy="92" r="4.5" fill="#3178C6"/><text x="256" y="96" fill="#E6E0E3" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5">TypeScript <tspan fill="#9A9096">21%</tspan></text><circle cx="29" cy="120" r="4.5" fill="#3572A5"/><text x="42" y="124" fill="#E6E0E3" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5">Python <tspan fill="#9A9096">18%</tspan></text><circle cx="243" cy="120" r="4.5" fill="#663399"/><text x="256" y="124" fill="#E6E0E3" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5">CSS <tspan fill="#9A9096">12%</tspan></text><circle cx="29" cy="148" r="4.5" fill="#E34C26"/><text x="42" y="152" fill="#E6E0E3" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5">HTML <tspan fill="#9A9096">6%</tspan></text><circle cx="243" cy="148" r="4.5" fill="#F34B7D"/><text x="256" y="152" fill="#E6E0E3" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12.5">C++ <tspan fill="#9A9096">3%</tspan></text>
+</svg>

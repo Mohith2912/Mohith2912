@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090709,55:2B0D14,100:6F111B&amp;height=210&amp;section=header&amp;text=Mohith%20Dharshan%20J&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=AI%20%26%20ML%20Enthusiast%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Data-Driven%20Systems&amp;descAlignY=62&amp;descSize=16" alt="Mohith Dharshan J — AI &amp; ML Enthusiast and Full-Stack Developer" width="100%" />
+<img src="./assets/header-banner.svg" alt="Mohith Dharshan J — AI &amp; ML Enthusiast and Full-Stack Developer" width="100%" />
 
 <a href="https://mohith-dharshan-j-cse-eec.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;pause=1200&amp;color=FF6B5F&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI+%26+ML+Enthusiast+%7C+Full-Stack+Developer;Turning+Raw+Data+Into+Intelligent+Systems;Computer+Vision+%E2%80%A2+Analytics+%E2%80%A2+End-to-End+Web+Products;Data+Speaks+When+You+Engineer+It." alt="Animated introduction" />
@@ -160,8 +160,8 @@ Opt-in professional discovery prototype turning natural-language intent into rev
 ## GitHub Analytics
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Mohith2912&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=F2B84B&amp;icon_color=EF3D46&amp;text_color=E2E8F0&amp;border_color=1E293B&amp;rank_icon=github" alt="Mohith's GitHub statistics" />
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohith2912&amp;layout=compact&amp;bg_color=0D1117&amp;title_color=F2B84B&amp;text_color=E2E8F0&amp;border_color=1E293B" alt="Most used languages" />
+  <img width="48%" src="./assets/github-stats.svg" alt="Mohith2912 GitHub snapshot" />
+  <img width="48%" src="./assets/top-langs.svg" alt="Top languages by repository" />
 </div>
 
 <p align="center">
@@ -195,6 +195,6 @@ Open to **AI & ML**, **data analytics**, and **full-stack engineering** roles, c
 
 **jmohith2912@gmail.com** &nbsp;·&nbsp; **+91 78451 22655** &nbsp;·&nbsp; **Chennai, Tamil Nadu, India**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:6F111B,55:2B0D14,100:090709&amp;height=100&amp;section=footer" alt="Decorative footer" width="100%" />
+<img src="./assets/footer-banner.svg" alt="Data speaks when you engineer it — Mohith Dharshan J" width="100%" />
 
 </div>
