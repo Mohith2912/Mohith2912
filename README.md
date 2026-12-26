@@ -1,25 +1,22 @@
 <div align="center">
 
-<img src="./assets/header-banner.svg" alt="Mohith Dharshan J — AI &amp; ML Enthusiast and Full-Stack Developer" width="100%" />
-
-<a href="https://mohith-dharshan-j-cse-eec.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;pause=1200&amp;color=FF6B5F&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=AI+%26+ML+Enthusiast+%7C+Full-Stack+Developer;Turning+Raw+Data+Into+Intelligent+Systems;Computer+Vision+%E2%80%A2+Analytics+%E2%80%A2+End-to-End+Web+Products;Data+Speaks+When+You+Engineer+It." alt="Animated introduction" />
-</a>
+<img src="./assets/header-banner.svg" alt="Mohith Dharshan J — Computer Science Student, Full-Stack Engineering &amp; Data Analytics" width="100%" />
 
 <p>
-  <a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-EF3D46?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/Mohith2912?tab=followers"><img src="https://img.shields.io/github/followers/Mohith2912?label=Followers&amp;style=for-the-badge&amp;color=151014&amp;labelColor=090709" alt="GitHub followers" /></a>
-  <a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/Repositories-35%2B%20Projects-151014?style=for-the-badge&amp;logo=github&amp;logoColor=F2B84B" alt="Repositories" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Mohith2912&amp;style=for-the-badge&amp;color=D52F3E&amp;labelColor=090709" alt="Profile views" />
+  <a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mohith--dharshan--j-1F6FEB?style=flat&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohith-dharshan-994357381/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jmohith2912@gmail.com"><img src="https://img.shields.io/badge/Email-jmohith2912%40gmail.com-24292F?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Mohith2912?tab=followers"><img src="https://img.shields.io/github/followers/Mohith2912?label=Followers&amp;style=flat&amp;color=24292F" alt="Followers" /></a>
+  <a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/Repositories-36-24292F?style=flat&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
 </p>
 
 <p>
-  <a href="#about-me">About</a> •
-  <a href="#focus-areas">Focus Areas</a> •
-  <a href="#tech-stack">Tech Stack</a> •
-  <a href="#featured-projects">Projects</a> •
-  <a href="#github-analytics">Analytics</a> •
-  <a href="#lets-connect">Connect</a>
+  <a href="#about-me">About</a> ·
+  <a href="#focus-areas">Focus Areas</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#github-analytics">Analytics</a> ·
+  <a href="#connect">Connect</a>
 </p>
 
 </div>
@@ -28,11 +25,9 @@
 
 ## About Me
 
-I'm **Mohith Dharshan J**, an **AI & ML enthusiast**, **full-stack developer**, and B.E. Computer Science & Engineering sophomore at **SRM Easwari Engineering College, Chennai** (`8.85` first-year average). I serve as a **LeetCode Ambassador** on campus and work as a **Web & App Developer Intern at LEAKX**.
+I'm **Mohith Dharshan J**, a B.E. Computer Science & Engineering sophomore at **SRM Easwari Engineering College, Chennai** (`8.85` CGPA). I serve as a **LeetCode Ambassador** on campus and work as a **Web & App Developer Intern at LEAKX**.
 
-I enjoy moving from raw datasets and model evaluation all the way to APIs, databases, responsive interfaces, and deployed products.
-
-> *“Without clean data, intelligence is guesswork; without full-stack engineering, models stay trapped in notebooks.”*
+I like working end to end: cleaning structured data, modeling and validating outputs, writing APIs and SQL schemas, and shipping usable web apps.
 
 ## Focus Areas
 
@@ -152,7 +147,7 @@ Opt-in professional discovery prototype turning natural-language intent into rev
 </table>
 
 <p align="center">
-  <a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/Browse%20All%20Repositories-35%2B%20Projects-151014?style=for-the-badge&amp;logo=github&amp;logoColor=F2B84B" alt="Browse all repositories" /></a>
+  <a href="https://github.com/Mohith2912?tab=repositories"><img src="https://img.shields.io/badge/All%20Repositories-36%20Public-24292F?style=flat&amp;logo=github&amp;logoColor=white" alt="All 36 public repositories" /></a>
 </p>
 
 ---
@@ -179,22 +174,21 @@ Opt-in professional discovery prototype turning natural-language intent into rev
 
 ---
 
-## Let's Connect
+## Connect
 
 <div align="center">
 
-Open to **AI & ML**, **data analytics**, and **full-stack engineering** roles, collaborations, and hackathon builds.
+Open to internships, collaborations, and hackathon builds across **full-stack engineering**, **data analytics**, and **AI/ML**.
 
 <p>
-  <a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-EF3D46?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/mohith-dharshan-994357381"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jmohith2912@gmail.com"><img src="https://img.shields.io/badge/Email-D52F3E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="tel:+917845122655"><img src="https://img.shields.io/badge/Phone-7845122655-151014?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=F2B84B" alt="Phone" /></a>
-  <a href="https://github.com/Mohith2912"><img src="https://img.shields.io/badge/GitHub-090709?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+  <a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=flat&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohith-dharshan-994357381/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jmohith2912@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Mohith2912"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
 </p>
 
-**jmohith2912@gmail.com** &nbsp;·&nbsp; **+91 78451 22655** &nbsp;·&nbsp; **Chennai, Tamil Nadu, India**
+<p><code>jmohith2912@gmail.com</code> &nbsp;·&nbsp; <code>+91 78451 22655</code> &nbsp;·&nbsp; Chennai, Tamil Nadu, India</p>
 
-<img src="./assets/footer-banner.svg" alt="Data speaks when you engineer it — Mohith Dharshan J" width="100%" />
+<img src="./assets/footer-banner.svg" alt="Mohith Dharshan J — Chennai, India" width="100%" />
 
 </div>
