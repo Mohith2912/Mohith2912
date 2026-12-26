@@ -1,14 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="Mohith Dharshan J — Chennai, India">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 105" width="1200" height="105" role="img" aria-label="Mohith Dharshan J — Chennai, India">
   <defs>
-    <clipPath id="fb-clip">
-      <rect x="0" y="0" width="1200" height="64" rx="8"/>
+    <clipPath id="wf-box">
+      <rect x="0" y="0" width="1200" height="105" rx="12"/>
     </clipPath>
+    <clipPath id="wf-wave1-clip">
+      <path d="M -1200 105 L 1200 105 L 1200 32 Q 900 2 600 32 T 0 32 T -600 32 T -1200 32 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="1200 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <clipPath id="wf-wave2-clip">
+      <path d="M 0 105 L 2400 105 L 2400 28 Q 2100 58 1800 28 T 1200 28 T 600 28 T 0 28 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="18s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <clipPath id="wf-main-clip">
+      <path d="M 0 105 L 2400 105 L 2400 38 Q 2100 6 1800 38 T 1200 38 T 600 38 T 0 38 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="11s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <linearGradient id="wf-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="48%" stop-color="#17345E"/>
+      <stop offset="100%" stop-color="#0F1F3A"/>
+    </linearGradient>
+    <linearGradient id="wf-wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="wf-wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17345E" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#17345E" stop-opacity="0.58"/>
+    </linearGradient>
   </defs>
-  <g clip-path="url(#fb-clip)">
-    <rect x="0" y="0" width="1200" height="64" fill="#0D1117"/>
-    <rect x="0" y="0" width="1200" height="2.5" fill="#2F81F7"/>
+
+  <g clip-path="url(#wf-box)">
+    <rect x="0" y="0" width="1200" height="105" fill="url(#wf-wave1)" clip-path="url(#wf-wave1-clip)"/>
+    <rect x="0" y="0" width="1200" height="105" fill="url(#wf-wave2)" clip-path="url(#wf-wave2-clip)"/>
+    <rect x="0" y="0" width="1200" height="105" fill="url(#wf-bg)" clip-path="url(#wf-main-clip)"/>
+
+    <text x="600" y="76" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Mohith Dharshan J  ·  Chennai, Tamil Nadu, India  ·  github.com/Mohith2912</text>
   </g>
-  <rect x="0.75" y="0.75" width="1198.5" height="62.5" rx="8" fill="none" stroke="#30363D" stroke-width="1.5"/>
-  <text x="48" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5"><tspan fill="#C9D1D9" font-weight="600">Mohith Dharshan J</tspan><tspan fill="#8B949E" font-weight="400">  ·  Chennai, Tamil Nadu, India</tspan></text>
-  <text x="1152" y="37" text-anchor="end" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">github.com/Mohith2912</text>
 </svg>
