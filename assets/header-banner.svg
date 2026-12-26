@@ -1,23 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Mohith Dharshan J — Computer Science Student, Full-Stack and Data Analytics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Mohith Dharshan J — Computer Science Student, Full-Stack and Data Analytics">
   <defs>
-    <clipPath id="hb-clip">
-      <rect x="0" y="0" width="1200" height="185" rx="10"/>
+    <clipPath id="wh-box">
+      <rect x="0" y="0" width="1200" height="210" rx="12"/>
     </clipPath>
+    <clipPath id="wh-wave1-clip">
+      <path d="M 0 0 L 2400 0 L 2400 156 Q 2100 202 1800 156 T 1200 156 T 600 156 T 0 156 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <clipPath id="wh-wave2-clip">
+      <path d="M -1200 0 L 1200 0 L 1200 162 Q 900 124 600 162 T 0 162 T -600 162 T -1200 162 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="1200 0" dur="18s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <clipPath id="wh-main-clip">
+      <path d="M 0 0 L 2400 0 L 2400 148 Q 2100 196 1800 148 T 1200 148 T 600 148 T 0 148 Z">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="11s" repeatCount="indefinite"/>
+      </path>
+    </clipPath>
+    <linearGradient id="wh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1F3A"/>
+      <stop offset="52%" stop-color="#17345E"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="wh-wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="wh-wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17345E" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#17345E" stop-opacity="0.58"/>
+    </linearGradient>
   </defs>
-  <g clip-path="url(#hb-clip)">
-    <rect x="0" y="0" width="1200" height="185" fill="#0D1117"/>
-    <rect x="0" y="0" width="1200" height="4" fill="#2F81F7"/>
+
+  <g clip-path="url(#wh-box)">
+    <rect x="0" y="0" width="1200" height="210" fill="url(#wh-wave1)" clip-path="url(#wh-wave1-clip)"/>
+    <rect x="0" y="0" width="1200" height="210" fill="url(#wh-wave2)" clip-path="url(#wh-wave2-clip)"/>
+    <rect x="0" y="0" width="1200" height="210" fill="url(#wh-bg)" clip-path="url(#wh-main-clip)"/>
+
+    <text x="600" y="84" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.5">Mohith Dharshan J</text>
+    <text x="600" y="118" text-anchor="middle" fill="#D2DCE8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Computer Science Student  ·  Full-Stack &amp; Data Analytics</text>
   </g>
-  <rect x="0.75" y="0.75" width="1198.5" height="183.5" rx="10" fill="none" stroke="#30363D" stroke-width="1.5"/>
-
-  <!-- Left: clean name & role -->
-  <text x="56" y="88" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.4">Mohith Dharshan J</text>
-  <text x="56" y="122" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Computer Science Student  ·  Full-Stack Engineering &amp; Data Analytics</text>
-  <text x="56" y="148" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">SRM Easwari Engineering College  ·  Web &amp; App Developer Intern @ LEAKX</text>
-
-  <!-- Right: minimal location pill & handle -->
-  <rect x="976" y="64" width="168" height="32" rx="16" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-  <circle cx="998" cy="80" r="4" fill="#3FB950"/>
-  <text x="1010" y="84.5" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Chennai, India</text>
-  <text x="1144" y="121" text-anchor="end" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">github.com/Mohith2912</text>
 </svg>
