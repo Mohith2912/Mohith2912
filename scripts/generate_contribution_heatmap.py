@@ -7,11 +7,11 @@ from pathlib import Path
 
 
 COLORS = {
-    0: "#EBE4D8",
-    1: "#F0C5BD",
-    2: "#D46E62",
-    3: "#A51E18",
-    4: "#171414",
+    0: "#21262D",
+    1: "#47A88A",
+    2: "#F6C945",
+    3: "#E65A38",
+    4: "#3B6BFF",
 }
 
 
@@ -49,10 +49,7 @@ def load_from_github_html(path: Path) -> dict[date, tuple[int, int]]:
             if num:
                 tooltip_counts[cell_id] = int(num.group(1).replace(",", ""))
 
-    for match in re.finditer(
-        r"<td\b[^>]*>",
-        text,
-    ):
+    for match in re.finditer(r"<td\b[^>]*>", text):
         tag = match.group(0)
         date_m = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', tag)
         level_m = re.search(r'data-level="([0-4])"', tag)
@@ -100,7 +97,7 @@ def build_svg(contributions: dict[date, tuple[int, int]]) -> str:
     rect_size = 12
     rect_gap = 3
     step = rect_size + rect_gap
-    left = 30
+    left = 32
     top = 18
     weeks = ((latest - start).days // 7) + 1
     width = left + weeks * step - rect_gap + 4
@@ -112,10 +109,9 @@ def build_svg(contributions: dict[date, tuple[int, int]]) -> str:
 
     svg = [
         f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg">',
-        '<rect width="100%" height="100%" rx="10" fill="#FAF7F2" stroke="#9E1F1C" stroke-opacity="0.32" stroke-width="1.4"/>',
         "<style>"
-        '.month-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#4F4742}'
-        '.day-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#4F4742}'
+        '.month-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#8E8A82}'
+        '.day-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#8E8A82}'
         "</style>",
         f'<g transform="translate({left},{top})">',
         '<text x="-6" y="21" text-anchor="end" class="day-label" dominant-baseline="middle">Mon</text>',
@@ -145,7 +141,7 @@ def build_svg(contributions: dict[date, tuple[int, int]]) -> str:
             title = html.escape(f"{day.isoformat()}: {count} {noun}")
             svg.append(
                 f'<rect x="{x}" y="{y}" width="{rect_size}" height="{rect_size}" '
-                f'fill="{COLORS[color_level]}" rx="2" ry="2">'
+                f'fill="{COLORS[color_level]}" rx="2.5" ry="2.5">'
                 f"<title>{title}</title></rect>"
             )
 
