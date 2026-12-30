@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 156 54" width="156" height="54" role="img" aria-label="Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 54" width="162" height="54" role="img" aria-label="Portfolio">
   <title>Portfolio</title>
-  <rect x="2" y="4" width="152" height="48" rx="8" fill="#000" opacity="0.32"/>
-  <rect x="0.75" y="0.75" width="154.5" height="48" rx="8" fill="#9E1C24" stroke="#F2C14E" stroke-width="1.5"/>
+  <rect x="2" y="4" width="158" height="48" rx="8" fill="#000" opacity="0.32"/>
+  <rect x="0.75" y="0.75" width="160.5" height="48" rx="8" fill="#9E1C24" stroke="#F2C14E" stroke-width="1.5"/>
   <rect x="0.75" y="0.75" width="5" height="48" rx="2" fill="#F2C14E"/>
-  <text x="80.0" y="24" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Portfolio</text>
-  <text x="80.0" y="39" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.5" letter-spacing="1.1" fill="#F2C14E">VISIT LIVE SITE</text>
+  <text x="83.0" y="24" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Portfolio</text>
+  <text x="83.0" y="39" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.5" letter-spacing="1.1" fill="#F2C14E">VISIT LIVE SITE</text>
 </svg>

@@ -61,7 +61,7 @@
 
 *心臓を捧げよ* — Open to internships, collaborations, and hackathon builds across **AI &amp; ML**, **data analytics**, and **full-stack engineering**.
 
-<p>
+<p align="center">
 <a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="assets/btn-portfolio.svg" height="54" alt="Portfolio — visit live site"></a>
 <a href="https://www.linkedin.com/in/mohith-dharshan-994357381/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn — connect"></a>
 <a href="https://mohith-dharshan-j-cse-eec.vercel.app/#resumes"><img src="assets/btn-resumes.svg" height="54" alt="4 Role-Tailored Résumés"></a>
