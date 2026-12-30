@@ -7,11 +7,11 @@ from pathlib import Path
 
 
 COLORS = {
-    0: "#111318",
-    1: "#1B4D3E",
-    2: "#2E7D5B",
-    3: "#D9A441",
-    4: "#D62828",
+    0: "#EBE4D8",
+    1: "#F0C5BD",
+    2: "#D46E62",
+    3: "#A51E18",
+    4: "#171414",
 }
 
 
@@ -112,9 +112,10 @@ def build_svg(contributions: dict[date, tuple[int, int]]) -> str:
 
     svg = [
         f'<svg width="{width}" height="{height}" viewBox="0 0 {width} {height}" xmlns="http://www.w3.org/2000/svg">',
+        '<rect width="100%" height="100%" rx="10" fill="#FAF7F2" stroke="#9E1F1C" stroke-opacity="0.32" stroke-width="1.4"/>',
         "<style>"
-        '.month-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#cecece}'
-        '.day-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#cecece}'
+        '.month-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#4F4742}'
+        '.day-label{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:11px;fill:#4F4742}'
         "</style>",
         f'<g transform="translate({left},{top})">',
         '<text x="-6" y="21" text-anchor="end" class="day-label" dominant-baseline="middle">Mon</text>',
