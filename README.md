@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Mohith Dharshan J. — I turn messy data into calm systems: AI models, SQL engines, and live web apps. CSE at Easwari Engineering College, Chennai.">
+  <source media="(max-width: 600px)" srcset="assets/hero-honors-mobile.svg">
+  <img src="assets/hero-honors.svg" width="100%" alt="Mohith Dharshan J. — I turn messy data into calm systems: AI models, SQL engines, and live web apps. CSE at Easwari Engineering College, Chennai.">
 </picture>
 
 <picture>
