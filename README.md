@@ -1,24 +1,24 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Mohith Dharshan J — AI &amp; ML Enthusiast and Full-Stack Developer in Chennai. Attack on Titan Survey Corps themed profile.">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile.webp">
+  <img src="assets/hero.webp" width="100%" alt="Mohith Dharshan J — AI &amp; ML Enthusiast and Full-Stack Developer in Chennai. Realistic Wall Maria storm-themed Attack on Titan profile.">
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" width="100%" alt="1,008 GitHub contributions in 2026 (Pull Shark and YOLO); 16 live deployments (15 Vercel + GitHub Pages); 36 public repositories; 8.85 CGPA at SRM Easwari Engineering College">
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.webp">
+  <img src="assets/stats.webp" width="100%" alt="1,008 GitHub contributions in 2026 (Pull Shark and YOLO); 16 live deployments (15 Vercel + GitHub Pages); 36 public repositories; 8.85 CGPA at SRM Easwari Engineering College">
 </picture>
 
 ## Selected work · 壁外調査
 
 <p align="center">
-<a href="https://medipath-clinic-portal.vercel.app"><img src="assets/card-medipath.svg" width="410" alt="Medipath: Multi-hospital coordination across clinic, patient, pharmacy &amp; admin portals. Next.js, TypeScript, MySQL"></a>
-<a href="https://onduty-cse.vercel.app"><img src="assets/card-onduty.svg" width="410" alt="On-Duty Portal: Multi-role campus approvals with bulk Excel import and QR-stamped PDF certificates. React 19, Flask, MySQL 8 (private repo)"></a>
-<a href="https://rr-auction-analyzer.vercel.app"><img src="assets/card-superr.svg" width="410" alt="SupeRR Selector S2: 189,553 IPL/T20I deliveries modeled with CAPR, Bayesian shrinkage and bootstrap uncertainty. Python, Stats, Vercel"></a>
-<a href="https://urban-furniture-web.vercel.app"><img src="assets/card-urban.svg" width="410" alt="Urban Furniture OS: GST invoices, double-entry ledgers, SSE live updates and split Vercel API + web deploy. Next.js, Flask, PostgreSQL"></a>
-<a href="https://beyond-syllabus-learn.vercel.app"><img src="assets/card-beyond.svg" width="410" alt="Beyond Syllabus: 42-model engineering curriculum graph with quizzes, podcasts and grounded AI study citations. Next.js, Prisma, MySQL"></a>
-<a href="https://ai-layer-seven.vercel.app"><img src="assets/card-layer.svg" width="410" alt="Layer (AI-Layer): Turns natural-language intent into reviewable filters over approved opt-in profiles. Next.js, OpenAI, Auth.js"></a>
-<a href="https://mohith2912.github.io/ARTERIMS/"><img src="assets/card-artemis.svg" width="410" alt="Artemis (ARTERIMS): Evidence-led AR review with deterministic rules and SHA-256 hash-chained log. FastAPI, React, GitHub Pages"></a>
-<a href="https://github.com/Mohith2912/Extend-Quality"><img src="assets/card-extendquality.svg" width="410" alt="EXtendQuality: Confidence-aware industrial bearing inspection pairing YOLOv11 with VLM review. OpenCV, YOLOv11, VLM"></a>
+<a href="https://medipath-clinic-portal.vercel.app"><img src="assets/card-medipath.webp" width="410" alt="Medipath: Multi-hospital coordination across clinic, patient, pharmacy &amp; admin portals. Next.js, TypeScript, MySQL"></a>
+<a href="https://onduty-cse.vercel.app"><img src="assets/card-onduty.webp" width="410" alt="On-Duty Portal: Multi-role campus approvals with bulk Excel import and QR-stamped PDF certificates. React 19, Flask, MySQL 8 (private repo)"></a>
+<a href="https://rr-auction-analyzer.vercel.app"><img src="assets/card-superr.webp" width="410" alt="SupeRR Selector S2: 189,553 IPL/T20I deliveries modeled with CAPR, Bayesian shrinkage and bootstrap uncertainty. Python, Stats, Vercel"></a>
+<a href="https://urban-furniture-web.vercel.app"><img src="assets/card-urban.webp" width="410" alt="Urban Furniture OS: GST invoices, double-entry ledgers, SSE live updates and split Vercel API + web deploy. Next.js, Flask, PostgreSQL"></a>
+<a href="https://beyond-syllabus-learn.vercel.app"><img src="assets/card-beyond.webp" width="410" alt="Beyond Syllabus: 42-model engineering curriculum graph with quizzes, podcasts and grounded AI study citations. Next.js, Prisma, MySQL"></a>
+<a href="https://ai-layer-seven.vercel.app"><img src="assets/card-layer.webp" width="410" alt="Layer (AI-Layer): Turns natural-language intent into reviewable filters over approved opt-in profiles. Next.js, OpenAI, Auth.js"></a>
+<a href="https://mohith2912.github.io/ARTERIMS/"><img src="assets/card-artemis.webp" width="410" alt="Artemis (ARTERIMS): Evidence-led AR review with deterministic rules and SHA-256 hash-chained log. FastAPI, React, GitHub Pages"></a>
+<a href="https://github.com/Mohith2912/Extend-Quality"><img src="assets/card-extendquality.webp" width="410" alt="EXtendQuality: Confidence-aware industrial bearing inspection pairing YOLOv11 with VLM review. OpenCV, YOLOv11, VLM"></a>
 </p>
 
 ## Expedition log · 2026
@@ -62,9 +62,9 @@
 *心臓を捧げよ* — Open to internships, collaborations, and hackathon builds across **AI &amp; ML**, **data analytics**, and **full-stack engineering**.
 
 <p align="center">
-<a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="assets/btn-portfolio.svg" height="54" alt="Portfolio — visit live site"></a>
-<a href="https://www.linkedin.com/in/mohith-dharshan-994357381/"><img src="assets/btn-linkedin.svg" height="54" alt="LinkedIn — connect"></a>
-<a href="https://mohith-dharshan-j-cse-eec.vercel.app/#resumes"><img src="assets/btn-resumes.svg" height="54" alt="4 Role-Tailored Résumés"></a>
-<a href="mailto:jmohith2912@gmail.com"><img src="assets/btn-email.svg" height="54" alt="Email Mohith Dharshan"></a>
-<a href="https://github.com/Mohith2912?tab=repositories"><img src="assets/btn-repos.svg" height="54" alt="All 36 public repositories"></a>
+<a href="https://mohith-dharshan-j-cse-eec.vercel.app/"><img src="assets/btn-portfolio.webp" height="54" alt="Portfolio — visit live site"></a>
+<a href="https://www.linkedin.com/in/mohith-dharshan-994357381/"><img src="assets/btn-linkedin.webp" height="54" alt="LinkedIn — connect"></a>
+<a href="https://mohith-dharshan-j-cse-eec.vercel.app/#resumes"><img src="assets/btn-resumes.webp" height="54" alt="4 Role-Tailored Résumés"></a>
+<a href="mailto:jmohith2912@gmail.com"><img src="assets/btn-email.webp" height="54" alt="Email Mohith Dharshan"></a>
+<a href="https://github.com/Mohith2912?tab=repositories"><img src="assets/btn-repos.webp" height="54" alt="All 36 public repositories"></a>
 </p>
