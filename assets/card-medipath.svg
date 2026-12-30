@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 232" width="410" height="232" role="img" aria-label="Medipath">
+  <title>Medipath: Multi-hospital coordination across clinic, patient, pharmacy &amp; admin teams.</title>
+  <defs>
+    <clipPath id="cclip"><rect width="410" height="232" rx="12"/></clipPath>
+    <pattern id="cdot" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#F6F0E4" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#cclip)">
+    <rect width="410" height="232" fill="#143B30"/>
+    <rect width="410" height="232" fill="url(#cdot)"/>
+    <rect x="0" y="0" width="410" height="4" fill="#F2C14E"/>
+    <!-- Right-side bespoke anime/tactical illustration -->
+    
+  <g transform="translate(324,116)">
+    <circle r="68" fill="#0B1F19" opacity="0.55" stroke="#F2C14E" stroke-opacity="0.35" stroke-dasharray="4 4"/>
+    <circle r="44" fill="none" stroke="#59D28B" stroke-opacity="0.45" stroke-width="1.2"/>
+    <!-- 4 Portal nodes linked around cross -->
+    <g stroke="#F2C14E" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.85">
+      <line x1="-42" y1="-36" x2="42" y2="-36"/>
+      <line x1="42" y1="-36" x2="42" y2="36"/>
+      <line x1="42" y1="36" x2="-42" y2="36"/>
+      <line x1="-42" y1="36" x2="-42" y2="-36"/>
+      <line x1="-42" y1="-36" x2="42" y2="36"/>
+      <line x1="42" y1="-36" x2="-42" y2="36"/>
+    </g>
+    <!-- Center medical cross crest -->
+    <circle r="18" fill="#D62828" stroke="#F6F0E4" stroke-width="2"/>
+    <path d="M-4 -10 H4 V-4 H10 V4 H4 V10 H-4 V4 H-10 V-4 H-4 Z" fill="#F6F0E4"/>
+    <!-- 4 District portals -->
+    <g fill="#123027" stroke="#59D28B" stroke-width="1.6">
+      <circle cx="-42" cy="-36" r="14"/><circle cx="42" cy="-36" r="14"/>
+      <circle cx="-42" cy="36" r="14"/><circle cx="42" cy="36" r="14"/>
+    </g>
+    <g font-family="Consolas,monospace" font-size="8.5" font-weight="700" fill="#F2C14E" text-anchor="middle">
+      <text x="-42" y="-33">CLN</text><text x="42" y="-33">PTN</text>
+      <text x="-42" y="39">PHR</text><text x="42" y="39">ADM</text>
+    </g>
+  </g>
+    <!-- Left-side crisp editorial dossier -->
+    <rect x="22" y="18" width="113" height="18" rx="3" fill="#0B0C10" stroke="#F2C14E" stroke-width="0.9" stroke-opacity="0.7"/>
+    <text x="31" y="30.5" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#F2C14E">4 LIVE PORTALS</text>
+    <text x="22" y="66" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="27" font-weight="700" fill="#F6F0E4" letter-spacing="-0.6">Medipath</text>
+    <text x="22" y="94" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#CFE2D8">Multi-hospital coordination</text>
+<text x="22" y="115" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#CFE2D8">across clinic, patient,</text>
+<text x="22" y="136" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#CFE2D8">pharmacy &amp; admin teams.</text>
+    <line x1="22" y1="180" x2="236" y2="180" stroke="#F6F0E4" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="22" y="201" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#A7B0BD">Next.js · TypeScript · MySQL</text>
+    <text x="386" y="208" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#F2C14E">↗</text>
+    <rect x="0.75" y="0.75" width="408.5" height="230.5" rx="11.5" fill="none" stroke="#F2C14E" stroke-opacity="0.32" stroke-width="1.2"/>
+  </g>
+</svg>

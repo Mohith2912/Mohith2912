@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 144" width="846" height="144" role="img" aria-label="1,008 contributions in 2026; 16 live deployments; 36 public repositories; 8.85 CGPA">
+  <title>1,008 contributions · 16 live deployments · 36 public repositories · 8.85 CGPA</title>
+  
+  <g transform="translate(0,0)">
+    <rect width="204" height="144" rx="10" fill="#EFE5CE" stroke="#B22222" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="0" width="204" height="4" rx="2" fill="#B22222"/>
+    <text x="18" y="23" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.8" font-weight="700" letter-spacing="1.4" fill="#B22222">EXPEDITION 26</text>
+    <text x="18" y="76" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="52" font-weight="700" fill="#141210" letter-spacing="-1.5">1,008</text>
+    <text x="18" y="106" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141210">contributions in 2026</text>
+    <text x="18" y="125" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#4B4239">Pull Shark · YOLO</text>
+  </g>
+  <g transform="translate(214,0)">
+    <rect width="204" height="144" rx="10" fill="#1B4D3E" stroke="#F2C14E" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="0" width="204" height="4" rx="2" fill="#F2C14E"/>
+    <text x="18" y="23" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.8" font-weight="700" letter-spacing="1.4" fill="#F2C14E">WALLS SECURED</text>
+    <text x="18" y="76" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="52" font-weight="700" fill="#F6F0E4" letter-spacing="-1.5">16</text>
+    <text x="18" y="106" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#F6F0E4">live deployments</text>
+    <text x="18" y="125" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#DCE4E0">15 Vercel + GH Pages</text>
+  </g>
+  <g transform="translate(428,0)">
+    <rect width="204" height="144" rx="10" fill="#16181F" stroke="#D62828" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="0" width="204" height="4" rx="2" fill="#D62828"/>
+    <text x="18" y="23" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.8" font-weight="700" letter-spacing="1.4" fill="#D62828">ARSENAL LOG</text>
+    <text x="18" y="76" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="52" font-weight="700" fill="#F2C14E" letter-spacing="-1.5">36</text>
+    <text x="18" y="106" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#F2C14E">public repositories</text>
+    <text x="18" y="125" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#B4BCC8">AI · Vision · SQL · Web</text>
+  </g>
+  <g transform="translate(642,0)">
+    <rect width="204" height="144" rx="10" fill="#9E1C24" stroke="#F2C14E" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="0" y="0" width="204" height="4" rx="2" fill="#F2C14E"/>
+    <text x="18" y="23" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.8" font-weight="700" letter-spacing="1.4" fill="#F2C14E">HONORS RANK</text>
+    <text x="18" y="76" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="52" font-weight="700" fill="#FFFFFF" letter-spacing="-1.5">8.85</text>
+    <text x="18" y="106" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">CGPA · B.E. CSE</text>
+    <text x="18" y="125" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#F2D5D8">SRM Easwari Engg. ’29</text>
+  </g>
+</svg>

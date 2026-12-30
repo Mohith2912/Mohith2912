@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 232" width="410" height="232" role="img" aria-label="Artemis">
+  <title>Artemis: Evidence-led AR review with deterministic rules &amp; SHA- 256 hash-chained log.</title>
+  <defs>
+    <clipPath id="cclip"><rect width="410" height="232" rx="12"/></clipPath>
+    <pattern id="cdot" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#F6F0E4" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#cclip)">
+    <rect width="410" height="232" fill="#181B21"/>
+    <rect width="410" height="232" fill="url(#cdot)"/>
+    <rect x="0" y="0" width="410" height="4" fill="#59D28B"/>
+    <!-- Right-side bespoke anime/tactical illustration -->
+    
+  <g transform="translate(324,116)">
+    <!-- SHA-256 Hash-Chain Audit Blocks -->
+    <line x1="0" y1="-56" x2="0" y2="56" stroke="#59D28B" stroke-width="2.5" stroke-dasharray="5 3"/>
+    <g transform="translate(-48,-60)">
+      <rect width="96" height="28" rx="4" fill="#101216" stroke="#59D28B" stroke-width="1.5"/>
+      <text x="10" y="18" font-family="Consolas,monospace" font-size="9.5" fill="#F2C14E">#01 · 8f3a…</text>
+      <circle cx="83" cy="14" r="5" fill="#59D28B"/>
+    </g>
+    <g transform="translate(-48,-14)">
+      <rect width="96" height="28" rx="4" fill="#101216" stroke="#D9A441" stroke-width="1.5"/>
+      <text x="10" y="18" font-family="Consolas,monospace" font-size="9.5" fill="#F6F0E4">#02 · 4b9c…</text>
+      <circle cx="83" cy="14" r="5" fill="#59D28B"/>
+    </g>
+    <g transform="translate(-48,32)">
+      <rect width="96" height="28" rx="4" fill="#1B4D3E" stroke="#F2C14E" stroke-width="1.6"/>
+      <text x="10" y="18" font-family="Consolas,monospace" font-size="9.5" font-weight="700" fill="#F6F0E4">#03 · OK ✓</text>
+      <circle cx="83" cy="14" r="5" fill="#F2C14E"/>
+    </g>
+  </g>
+    <!-- Left-side crisp editorial dossier -->
+    <rect x="22" y="18" width="100" height="18" rx="3" fill="#0B0C10" stroke="#59D28B" stroke-width="0.9" stroke-opacity="0.7"/>
+    <text x="31" y="30.5" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#59D28B">AUDIT LEDGER</text>
+    <text x="22" y="66" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="27" font-weight="700" fill="#F6F0E4" letter-spacing="-0.6">Artemis</text>
+    <text x="22" y="94" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#BDC5D1">Evidence-led AR review with</text>
+<text x="22" y="115" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#BDC5D1">deterministic rules &amp; SHA-</text>
+<text x="22" y="136" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#BDC5D1">256 hash-chained log.</text>
+    <line x1="22" y1="180" x2="236" y2="180" stroke="#F6F0E4" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="22" y="201" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#A7B0BD">FastAPI · React · GH Pages</text>
+    <text x="386" y="208" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#59D28B">↗</text>
+    <rect x="0.75" y="0.75" width="408.5" height="230.5" rx="11.5" fill="none" stroke="#59D28B" stroke-opacity="0.32" stroke-width="1.2"/>
+  </g>
+</svg>

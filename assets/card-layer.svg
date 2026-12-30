@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 232" width="410" height="232" role="img" aria-label="Layer (AI-Layer)">
+  <title>Layer (AI-Layer): Turns natural-language intent into reviewable filters over approved opt-in profiles.</title>
+  <defs>
+    <clipPath id="cclip"><rect width="410" height="232" rx="12"/></clipPath>
+    <pattern id="cdot" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#141210" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#cclip)">
+    <rect width="410" height="232" fill="#E8DFC8"/>
+    <rect width="410" height="232" fill="url(#cdot)"/>
+    <rect x="0" y="0" width="410" height="4" fill="#1B4D3E"/>
+    <!-- Right-side bespoke anime/tactical illustration -->
+    
+  <g transform="translate(324,118)">
+    <!-- Subtle concentric scouting radar rings -->
+    <circle r="66" fill="none" stroke="#1B4D3E" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="4 4"/>
+    <circle r="48" fill="none" stroke="#8E1B24" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- Stacked Isometric Trust / Filter Layers -->
+    <g transform="translate(0, 28)">
+      <polygon points="0,-24 58,0 0,24 -58,0" fill="#141210" opacity="0.88" stroke="#D9A441" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(0, 2)">
+      <polygon points="0,-24 58,0 0,24 -58,0" fill="#1B4D3E" opacity="0.92" stroke="#F6F0E4" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(0, -24)">
+      <polygon points="0,-24 58,0 0,24 -58,0" fill="#8E1B24" opacity="0.94" stroke="#F2C14E" stroke-width="1.6"/>
+      <circle r="10" fill="none" stroke="#F6F0E4" stroke-width="2"/>
+      <line x1="7" y1="7" x2="17" y2="17" stroke="#F2C14E" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </g>
+    <!-- Left-side crisp editorial dossier -->
+    <rect x="22" y="18" width="127" height="18" rx="3" fill="#141210" stroke="#1B4D3E" stroke-width="0.9" stroke-opacity="0.7"/>
+    <text x="31" y="30.5" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#1B4D3E">OPT-IN DISCOVERY</text>
+    <text x="22" y="66" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="27" font-weight="700" fill="#141210" letter-spacing="-0.6">Layer (AI-Layer)</text>
+    <text x="22" y="94" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4B4237">Turns natural-language intent</text>
+<text x="22" y="115" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4B4237">into reviewable filters over</text>
+<text x="22" y="136" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#4B4237">approved opt-in profiles.</text>
+    <line x1="22" y1="180" x2="236" y2="180" stroke="#141210" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="22" y="201" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#574D42">Next.js · OpenAI · Auth.js</text>
+    <text x="386" y="208" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#1B4D3E">↗</text>
+    <rect x="0.75" y="0.75" width="408.5" height="230.5" rx="11.5" fill="none" stroke="#1B4D3E" stroke-opacity="0.32" stroke-width="1.2"/>
+  </g>
+</svg>

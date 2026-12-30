@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 232" width="410" height="232" role="img" aria-label="Beyond Syllabus">
+  <title>Beyond Syllabus: Engineering curriculum graph with quizzes, podcasts &amp; grounded AI study citations.</title>
+  <defs>
+    <clipPath id="cclip"><rect width="410" height="232" rx="12"/></clipPath>
+    <pattern id="cdot" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#FFFFFF" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#cclip)">
+    <rect width="410" height="232" fill="#7D1720"/>
+    <rect width="410" height="232" fill="url(#cdot)"/>
+    <rect x="0" y="0" width="410" height="4" fill="#F2C14E"/>
+    <!-- Right-side bespoke anime/tactical illustration -->
+    
+  <g transform="translate(324,118)">
+    <!-- ConceptNode Constellation Graph + Open Book -->
+    <g stroke="#F2C14E" stroke-width="1.4" stroke-opacity="0.7">
+      <line x1="-42" y1="-44" x2="0" y2="-62"/>
+      <line x1="0" y1="-62" x2="46" y2="-38"/>
+      <line x1="-42" y1="-44" x2="6" y2="-16"/>
+      <line x1="6" y1="-16" x2="46" y2="-38"/>
+      <line x1="-42" y1="-44" x2="-26" y2="8"/>
+      <line x1="6" y1="-16" x2="26" y2="12"/>
+    </g>
+    <g fill="#F6F0E4" stroke="#141210" stroke-width="1.4">
+      <circle cx="-42" cy="-44" r="6"/><circle cx="0" cy="-62" r="7.5" fill="#F2C14E"/>
+      <circle cx="46" cy="-38" r="6"/><circle cx="6" cy="-16" r="8" fill="#59D28B"/>
+      <circle cx="-26" cy="8" r="5"/><circle cx="26" cy="12" r="5.5"/>
+    </g>
+    <!-- Tactical Open Grimoire -->
+    <path d="M-54 14 Q-26 6 0 22 Q26 6 54 14 L54 58 Q26 50 0 64 Q-26 50 -54 58 Z"
+          fill="#EFE5CE" stroke="#141210" stroke-width="1.8"/>
+    <line x1="0" y1="22" x2="0" y2="64" stroke="#8E1B24" stroke-width="2"/>
+    <g stroke="#7A1313" stroke-opacity="0.45" stroke-width="1.6">
+      <line x1="-42" y1="28" x2="-12" y2="30"/><line x1="-42" y1="38" x2="-14" y2="40"/><line x1="-42" y1="48" x2="-18" y2="49"/>
+      <line x1="12" y1="30" x2="42" y2="28"/><line x1="14" y1="40" x2="42" y2="38"/><line x1="18" y1="49" x2="42" y2="48"/>
+    </g>
+  </g>
+    <!-- Left-side crisp editorial dossier -->
+    <rect x="22" y="18" width="140" height="18" rx="3" fill="#0B0C10" stroke="#F2C14E" stroke-width="0.9" stroke-opacity="0.7"/>
+    <text x="31" y="30.5" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="9" font-weight="700" letter-spacing="1.2" fill="#F2C14E">EDTECH · 42 MODELS</text>
+    <text x="22" y="66" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="27" font-weight="700" fill="#FFFFFF" letter-spacing="-0.6">Beyond Syllabus</text>
+    <text x="22" y="94" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#F1D4D7">Engineering curriculum graph</text>
+<text x="22" y="115" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#F1D4D7">with quizzes, podcasts &amp;</text>
+<text x="22" y="136" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#F1D4D7">grounded AI study citations.</text>
+    <line x1="22" y1="180" x2="236" y2="180" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="22" y="201" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="11" font-weight="600" fill="#A7B0BD">Next.js · Prisma · MySQL</text>
+    <text x="386" y="208" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="13" font-weight="700" fill="#F2C14E">↗</text>
+    <rect x="0.75" y="0.75" width="408.5" height="230.5" rx="11.5" fill="none" stroke="#F2C14E" stroke-opacity="0.32" stroke-width="1.2"/>
+  </g>
+</svg>

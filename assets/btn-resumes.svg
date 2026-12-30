@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 54" width="162" height="54" role="img" aria-label="4 Résumés">
+  <title>4 Résumés</title>
+  <rect x="2" y="4" width="158" height="48" rx="8" fill="#000" opacity="0.32"/>
+  <rect x="0.75" y="0.75" width="160.5" height="48" rx="8" fill="#EFE5CE" stroke="#1B4D3E" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="5" height="48" rx="2" fill="#1B4D3E"/>
+  <text x="83.0" y="24" text-anchor="middle" font-family="Georgia,'Times New Roman','Noto Serif',serif" font-size="14.5" font-weight="700" fill="#141210">4 Résumés</text>
+  <text x="83.0" y="39" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace" font-size="8.5" letter-spacing="1.1" fill="#1B4D3E">ROLE-TAILORED PDFS</text>
+</svg>
