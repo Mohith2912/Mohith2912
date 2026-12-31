@@ -25,33 +25,35 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Download latest contribution data
+      - name: Download latest contribution data (public + anonymized private)
         run: |
-          DATA_FILE="$RUNNER_TEMP/contribution-heatmap.json"
+          DATA_FILE="$RUNNER_TEMP/contribution-heatmap.html"
           if curl --fail --location --retry 3 --max-time 20 \
-            "https://github-contributions-api.jogruber.de/v4/Mohith2912?y=last" \
-            --output "$DATA_FILE"; then
+            -H "Cache-Control: no-cache" \
+            -H "User-Agent: Mozilla/5.0" \
+            "https://github.com/users/Mohith2912/contributions?cb=$(date +%s)" \
+            --output "$DATA_FILE" && grep -q 'data-date="' "$DATA_FILE"; then
             echo "DATA_FILE=$DATA_FILE" >> "$GITHUB_ENV"
           else
-            echo "Primary API failed; falling back to GitHub contributions page."
-            DATA_FILE="$RUNNER_TEMP/contribution-heatmap.html"
+            echo "Primary GitHub HTML fetch failed; falling back to jogruber API."
+            DATA_FILE="$RUNNER_TEMP/contribution-heatmap.json"
             curl --fail --location --retry 3 --max-time 20 \
-              "https://github.com/users/Mohith2912/contributions" \
+              "https://github-contributions-api.jogruber.de/v4/Mohith2912?y=last" \
               --output "$DATA_FILE"
             echo "DATA_FILE=$DATA_FILE" >> "$GITHUB_ENV"
           fi
 
-      - name: Generate warm dark heatmap
+      - name: Generate editorial heatmap with streak summary
         run: |
           python3 scripts/generate_contribution_heatmap.py \
             "$DATA_FILE" \
-            assets/contribution-heatmap.svg
+            assets/heatmap-live.svg
 
       - name: Commit heatmap update
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution-heatmap.svg
+          git add assets/heatmap-live.svg
           if git diff --staged --quiet; then
             echo "Contribution heatmap is already up to date."
             exit 0

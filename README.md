@@ -4,8 +4,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
-  <img src="assets/stats.svg" width="100%" alt="1,008 contributions logged across 2026; 16 live deployments (15 Vercel + GH Pages); 36 public repositories; 8.85 first-year CGPA">
+  <source media="(max-width: 600px)" srcset="assets/stats-2026-mobile.svg">
+  <img src="assets/stats-2026.svg" width="100%" alt="1,036 contributions in 2026 (38-day streak, public and anonymized private); 16 live deployments (15 Vercel + GH Pages); 36 public repositories; 8.85 first-year CGPA">
 </picture>
 
 ## Selected work
@@ -24,7 +24,7 @@
 ## This year in commits
 
 <p align="center">
-  <img src="assets/contribution-heatmap.svg" width="100%" alt="Mohith2912 daily auto-updated GitHub contribution heatmap">
+  <img src="assets/heatmap-live.svg" width="100%" alt="Mohith2912 daily auto-updated GitHub contribution heatmap showing public and anonymized private contributions and streak">
 </p>
 
 <details>
